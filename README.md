@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36832391/README.md)
 # EV battery field data
 
 If a lab wanted to age a battery the way real drivers do, what should its test look like?
